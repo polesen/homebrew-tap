@@ -1,8 +1,8 @@
 class Datacow < Formula
   desc "Zero-config terminal database explorer, like k9s or lazygit but for databases"
   homepage "https://github.com/polesen/datacow"
-  url "https://github.com/polesen/datacow/releases/download/v0.2.0/datacow-0.2.0.tar.gz"
-  sha256 "55cacd93b603e46e794663e34e99eba2dba3ea4a0a02528b98239d72b63191df"
+  url "https://github.com/polesen/datacow/releases/download/v0.3.0/datacow-0.3.0.tar.gz"
+  sha256 "b11653b36ad518939def2e4478118ef20a8964de23c89f44b8cf319ad93d361e"
   license "MIT"
   head "https://github.com/polesen/datacow.git", branch: "main"
 
